@@ -1,0 +1,62 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.auth-page {
+    background: linear-gradient(135deg, #e8eefc, #f4f6f9);
+}
+
+.auth-card {
+    border: none;
+    border-radius: 12px;
+}
+
+.auth-card h2 {
+    font-weight: 700;
+    color: #212529;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.btn-primary {
+    padding: 11px;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+
+.dashboard-page {
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+.dashboard-card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.dashboard-card .card-body {
+    padding: 25px;
+}
+
+.dashboard-card h5 {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
